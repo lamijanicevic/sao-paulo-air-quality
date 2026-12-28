@@ -1,2 +1,8 @@
 data/
 .venv/
+
+# macOS i Jupyter
+.DS_Store
+.ipynb_checkpoints/
+.jupyter/
+__pycache__/
